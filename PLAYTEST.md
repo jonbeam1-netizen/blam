@@ -16,6 +16,21 @@ Live link: https://jonbeam1-netizen.github.io/blam/ (hard refresh once: Ctrl+Shi
 - [ ] Nothing covers Deputy Duck or the gun
 - Also in 0.032-0.036: practice list below the floor edge (static), every menu sign static, pillar RELOAD markers only when empty, hit ding +9 dB.
 
+## Build 0.042: SOCCER (stage 15, 2026-11-23)
+- [ ] THE SET: a floodlit pitch at night from behind the penalty spot: the goal with a white net (a dark tarp behind it), a stand full of little duck fans with flags, ad boards, two floodlight towers, corner flags, the B.L.A.M. F.C. scoreboard with a flip-dot GOALS - SAVES panel. Does it read? Too busy up top? Anything covering the HUD duck, the hearts, the timer, the quota pill or the gun?
+- [ ] THE GOALIE DUCK: red cap, cyan jersey with a 1, big gloves, shuffling side to side in the goal. Big enough (about 38 px)?
+- [ ] THE KICK: hit the ball's RIGHT side and it curls to the LEFT post, the left side to the right post, the middle goes straight; hit it LOW and it lofts (low corners of the ball = the top corners of the goal). Readable? Does the zone you meant come out?
+- [ ] GOAL: the net bulges, the crowd jumps, +300 (+100 in a top corner), the next ball is tossed in 0.8 s later.
+- [ ] CAUGHT: he dives (or takes it at the chest), gets up and throws it back. No hit, no points, the HIT counter does not move. Fair?
+- [ ] LOST BALL: leave one too long: a whistle and it rolls away (5 / 4.2 / 3.6 / 3 s a ball).
+- [ ] SHOOT THE GOALIE: feathers, stars, hands on his head, LIFE -1 and -300. Try it: keep it or cut it?
+- [ ] DIFFICULTY: Beginner the ball sits still and he is slow; from Advanced it rolls toward you; Very Hard / Insane two balls on two spots, a quicker goalie with a longer reach. Insane fair?
+- [ ] VARIANTS (ammo only): GOAL 1 KICKOFF free fire; GOAL 2 PENALTIES 8 per magazine (side reload); GOAL 3 EXTRA TIME 12 per magazine.
+- [ ] FINALE: the whistle, one last ball into the top corner with the goalie diving the wrong way, the scoreboard flips to B.L.A.M., flags wave.
+- [ ] LEVEL CARD (FREE PLAY and HIGH SCORES): night stadium, the goal, the goalie diving, the ball in the corner. Briefing icon: a ball in a goal; the don't-shoot sticker is the goalie's face.
+- [ ] Sounds (synth, untested by ear): the kick thump, the dive whoosh + "hup", the glove smack + crowd "ohhh", the net swish, the whistle, the cheer, the pitch bed (crowd murmur, a far "o-LE!" chant, wind).
+- NOT VERIFIED yet: anything by ear (built and checked muted); real mouse / touch play; a real frame rate; portrait; a two-browser versus.
+
 ## Build 0.041: MOLE HOLES (stage 14, 2026-11-15)
 - [ ] THE SET: a sunny backyard lawn rising gently to a white picket fence, mowed in stripes; 12 mole holes (3 rows x 4, the far row smaller); a red shed with the B.L.A.M. LAWN CARE sign over its door, a garden gnome, a sprinkler ticking in the far right corner, flower beds, butterflies, trees and a neighbour's roof over the fence. Does it read? Anything covering the HUD duck, the hearts, the timer, the quota pill or the gun?
 - [ ] THE MOLES: pop up out of the holes with a dirt puff, hold, look about, duck back down. Three paints (brown, blue-grey, ginger). Big enough in the back row? Hold 1.6 / 1.15 / 0.8 / 0.65 s.

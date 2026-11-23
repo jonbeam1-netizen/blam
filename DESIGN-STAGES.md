@@ -362,7 +362,7 @@ SIMPLE. Whack-a-mole with a gun. Three ammo-only variants.
 
 **Done when:** registered as 'moles' (name 'MOLE HOLES', short 'MOLE') after dock, 3 variants (ammo only), 4 tiers, briefing icons (mole / the engine's bomb), versus-safe (every pop is a pure function of seed / tier and the stage clock), no console errors, Beginner + Insane play-checked MUTED, draw calls, screenshots, the doc text handed to Fable; the agent edits ONLY `js/stages/moles.js` + its harness.
 
-## 15. SOCCER build brief (Fable, Jon answered 2026-11-01; stage 14) -- WAITING FOR GO
+## 15. SOCCER build brief (Fable, Jon answered 2026-11-01; now stage 15, after MOLE HOLES) -- GO given 2026-11-23 ("make another level", picked SOCCER). The count hook is in stage.js as def.countHit(sp, lt, zone). Add: level card via def.drawCard (#110 rule).
 SIMPLE. Shoot the ball into the goal past the goalie duck. Three ammo-only variants.
 
 **Scene:** a pitch from the penalty spot, the GOAL at the far end with a net, a GOALIE DUCK in it (range.js's placeholder voxel duck style with gloves and a cap, `js/duck.js` untouched) shuffling side to side, a little stand behind with a scoreboard reading "B.L.A.M. F.C." (the fixed logo), corner flags, floodlights. Original art, pixel / dither voxel.

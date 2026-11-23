@@ -138,6 +138,14 @@
      bombUp      : a bomb pops up out of a hole: an iron clunk on the rim + the fuse fizzing (opts.u; shooting it = 'bomb' + 'lifeLost')
      moleCards   : the finale: four quick rising pops (the moles come up with B. L. A. M.) + a little ta-daa ('finale' plays too)
      + the ambience bed 'moles' (K.stageBeds.lawn: a breeze, birds chirping now and then, the sprinkler ticking round and ratcheting back)
+   SOCCER (stage 15; recipes + the bed are defined in stages/soccer.js with SFXKit.def / K.stageBeds):
+     ballKick    : a boot meets the ball: a leather thump, a slap, a grass scuff (opts.u; a goal also plays 'hit', a catch does not)
+     goalieDive  : the goalie dives for a kick: a whoosh + a little "hup!" (opts.u; not for a ball straight at him)
+     goalieCatch : a save: a glove smack on the ball + a deflated "ohhh" from the crowd (opts.u)
+     netSwish    : a goal: the ball in the net, a soft swish + the frame's rope rattle (opts.u)
+     whistle     : the referee's pea whistle: the kickoff, a lost ball (opts.long = the full-time blast at the finale)
+     crowdCheer  : a goal: the stand roars with whoops (opts.big = the finale: longer)
+     + the ambience bed 'soccer' (K.stageBeds.pitch: the crowd murmuring, a far "o-LE!" chant now and then, a far whistle, wind in the flags)
    Internal (the router plays these itself): duckScared, duckRelief, duckHeckle, duckCheer, duckSad (Deputy Duck's
    pose changes, watched on BLAM.G.duck.pose; duckQuiet(s) mutes the scared / relief ones for s seconds, used by the
    bomb's silent scared face), the title-menu chiptune and a quiet ambience bed per stage.

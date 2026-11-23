@@ -152,11 +152,23 @@ class Run {
   // ---------- scoring ----------
   // apply an awarded hit (single player: immediately; versus: when the host says so)
   // zone = the hit mesh's userData.zone (e.g. 'skull' / 'ribs'), handed to def.points(sp, lt, zone)
+  // COUNT HOOK (soccer s.15, cups s.16): a stage may define def.countHit(sp, lt, zone) -> bool, pure in its arguments.
+  // When it returns false the spawn is still TAKEN (and tg.shatter runs, so the stage animates it) and the shot still
+  // scores def.points, but P.hits / streak / fastest are untouched, the quota does not advance, no 'hit' sound plays
+  // and the event is { type: 'take' } (the stage plays its own sound). Versus-safe: both tabs run applyHit with the
+  // same zone and stage time.
   applyHit(by, tid, st, point, zone) {
     if (this.taken.has(tid)) return false;
     const sp = this.timeline[tid]; if (!sp) return false;
     const lt = st - sp.t0, pts = this.def.points(sp, lt, zone || undefined), P = this.players[by];
     this.taken.set(tid, by);
+    if (this.def.countHit && this.def.countHit(sp, lt, zone || undefined) === false) {
+      P.score += pts;
+      const tk = this.byId(tid);
+      if (tk && tk.alive) { tk.shatter(point || null, { tint: this.versus ? PCOLS[by] : null }); tk.deadT = this.t; }
+      this.events.push({ type: 'take', by, tid, pts, step: tk && tk.step });
+      return true;
+    }
     P.hits++; P.streak++; P.bestStreak = Math.max(P.bestStreak, P.streak); P.score += pts; P.hitAge = 0; P.fastest = Math.min(P.fastest, Math.max(0, lt - (sp.readyAt || 0)));
     const tg = this.byId(tid);
     if (tg && tg.alive) { tg.shatter(point || null, { tint: this.versus ? PCOLS[by] : null }); tg.deadT = this.t; }
