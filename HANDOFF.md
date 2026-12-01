@@ -4,15 +4,14 @@ Read this first in a new session. `CLAUDE.md` one folder up holds the shared rul
 
 ## TL;DR
 
-- **Live:** Build 0.041 on GitHub Pages (https://jonbeam1-netizen.github.io/blam/), 14 levels.
-- **Built, not pushed:** Build 0.042 adds SOCCER (stage 15). Committed locally 2026-11-23; push only when Jon says.
-- **Waiting on Jon:** say whether to push 0.042; play 0.039 to 0.042 (MARSH HUNT, THE DOCK, MOLE HOLES, SOCCER) and answer their open questions (below).
+- **Live:** Build 0.042 on GitHub Pages (https://jonbeam1-netizen.github.io/blam/), 15 levels. Pushed 2026-12-01 on Jon's "Push it".
+- **Waiting on Jon:** play 0.039 to 0.042 (MARSH HUNT, THE DOCK, MOLE HOLES, SOCCER) and answer their open questions (below).
 - **Next level:** SHUFFLE CUPS (brief written, s.16) or a new idea. Nothing starts without "go". The FREE PLAY picker is now full (2 pages of 8); a 16th level needs a page 3, not checked yet.
 - **Next free gripe number: #117.**
 
 ## Where we left off (2026-11-23)
 
-- 2026-11-23: Jon said "make another level" and picked SOCCER. Fable added the count hook to `stage.js` (`def.countHit(sp, lt, zone)`: false = the spawn is taken and scores, but no HIT, no streak, no quota); one Opus-high agent built `js/stages/soccer.js`; Fable wired it in as build 0.042, checked it muted in the real menus (card, briefing, a save that leaves HITS alone, a top-corner goal = 400, a goalie shot = LIFE -1 / -300, no console errors) and committed. Not pushed.
+- 2026-11-23: Jon said "make another level" and picked SOCCER. Fable added the count hook to `stage.js` (`def.countHit(sp, lt, zone)`: false = the spawn is taken and scores, but no HIT, no streak, no quota); one Opus-high agent built `js/stages/soccer.js`; Fable wired it in as build 0.042, checked it muted in the real menus (card, briefing, a save that leaves HITS alone, a top-corner goal = 400, a goalie shot = LIFE -1 / -300, no console errors) and committed. Pushed 2026-12-01 on Jon's "Push it" (Pages built, live site checked: BUILD 0.042, soccer.js loaded).
 
 - Last build: 0.041 MOLE HOLES, pushed 2026-11-15 on Jon's "Push it". Jon has not played it.
 - 2026-11-20: added `STATUS.md` (for HQ) and this file; the test server path in `.claude/launch.json` now points at this folder instead of the old OneDrive copy. No game changes.
